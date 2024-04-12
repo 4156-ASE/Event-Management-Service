@@ -34,7 +34,7 @@
     "handlebars": "^4.7.8",
     "jsonwebtoken": "^9.0.2",
     "module-alias": "^2.2.3",
-    "mysql2": "^3.6.1",
+    "mysql2": "^3.9.4",
     "nodemailer": "^6.9.7",
     "pg": "^8.11.3",
     "reflect-metadata": "^0.1.13",
